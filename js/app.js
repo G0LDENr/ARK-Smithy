@@ -1,11 +1,19 @@
-// ===== Splash screen =====
+// ===== Splash screen (solo una vez por sesión) =====
 const splash = document.getElementById('splash');
-window.addEventListener('load', () => {
-  setTimeout(() => {
-    splash.classList.add('hide');
-    setTimeout(() => splash.remove(), 600);
-  }, 3000);
-});
+
+if (sessionStorage.getItem('splashShown') === 'true') {
+  // Ya se mostró en esta sesión → quitar de inmediato
+  splash.remove();
+} else {
+  // Primera vez → mostrar 3 segundos
+  window.addEventListener('load', () => {
+    setTimeout(() => {
+      splash.classList.add('hide');
+      setTimeout(() => splash.remove(), 600);
+      sessionStorage.setItem('splashShown', 'true');
+    }, 3000);
+  });
+}
 
 // ===== Elementos =====
 const sidebar   = document.getElementById('sidebar');

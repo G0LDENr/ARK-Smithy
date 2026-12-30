@@ -1,4 +1,4 @@
-const CACHE = 'ark-smithy-v1.0.2';
+const CACHE = 'ark-smithy-v1.0.3';
 const ASSETS = [
   './',
   './index.html',
@@ -11,7 +11,10 @@ const ASSETS = [
   './views/fabricacion.html',
   './views/calculadora.html',
   './views/configuracion.html',
-  './views/informacion.html'
+  './views/informacion.html',
+  './database/estructuras.js',
+  './database/herramientas.js',
+  './database/fabricacion.js',
 ];
 
 self.addEventListener('install', e => {
