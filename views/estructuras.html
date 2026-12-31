@@ -1,5 +1,54 @@
-<div class="construction">
-  <i data-lucide="construction"></i>
-  <h2>En construcción</h2>
-  <p>La vista de Estructuras estará disponible pronto.</p>
+<link rel="stylesheet" href="css/estructuras.css">
+
+<div class="estructuras-view">
+
+  <div class="top-bar">
+    <div class="search-box">
+      <i data-lucide="search"></i>
+      <input type="text" id="searchInput" placeholder="Buscar estructura...">
+    </div>
+    <button id="sortBtn" class="sort-btn" aria-label="Ordenar">
+      <i data-lucide="arrow-up-a-z"></i>
+    </button>
+  </div>
+
+  <div class="tiers" id="tiersContainer"></div>
+
+  <div class="cards" id="cardsContainer"></div>
+
+</div>
+
+<div id="modalOverlay" class="modal-overlay">
+  <div class="modal">
+    <div class="modal-header">
+      <div class="modal-header-left">
+        <img id="modalImg" src="" alt="" class="modal-img">
+        <div class="modal-header-info">
+          <h3 id="modalNombre"></h3>
+          <span id="modalTier" class="modal-tier"></span>
+        </div>
+      </div>
+      <div class="modal-header-right">
+        <button id="favBtn" class="icon-btn" aria-label="Favorito">
+          <i data-lucide="star"></i>
+        </button>
+        <button id="closeModal" class="icon-btn" aria-label="Cerrar">
+          <i data-lucide="x"></i>
+        </button>
+      </div>
+    </div>
+
+    <div class="modal-body">
+      <h4 class="recursos-title">Recursos</h4>
+      <div id="modalRecursos" class="recursos-list"></div>
+
+      <div class="tip-box">
+        <div class="tip-header">
+          <i data-lucide="lightbulb"></i>
+          <span>Tip</span>
+        </div>
+        <p id="modalTip"></p>
+      </div>
+    </div>
+  </div>
 </div>
