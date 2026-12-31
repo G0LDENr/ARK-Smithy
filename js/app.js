@@ -4,6 +4,8 @@ const splash = document.getElementById('splash');
 if (sessionStorage.getItem('splashShown') === 'true') {
   splash.remove();
 } else {
+  // Primera vez → quitar hidden para que se vea
+  splash.classList.remove('hidden');
   window.addEventListener('load', () => {
     setTimeout(() => {
       splash.classList.add('hide');
