@@ -25,7 +25,7 @@ window.RECURSOS = {
   },
   fosforo: {
     nombre: "Fosforo",
-    imagen: "img/recursos/Fosforo.png"
+    imagen: "img/fabricacion/Fosforo.png"
   },
   silex: {
     nombre: "Silex",
