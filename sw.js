@@ -1,9 +1,12 @@
-const CACHE = 'ark-smithy-v1.0.4';
+const CACHE = 'ark-smithy-v1.0.8';
 const ASSETS = [
   './',
   './index.html',
-  './css/styles.css',
+  './css/index.css',
   './css/estructuras.css',
+  './css/calculadora.css',
+  './css/herramientas.css',
+  './css/fabricacion.css',
   './js/app.js',
   './manifest.json',
   './icons/icon.png',

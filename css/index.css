@@ -167,7 +167,12 @@ body {
   opacity: 1;
   transition: opacity .5s ease;
 }
-.splash.hidden { display: none; }
+
+/* Si ya se mostró en esta sesión → oculto desde el primer render */
+html.no-splash .splash {
+  display: none !important;
+}
+
 .splash.hide { opacity: 0; pointer-events: none; }
 .splash-logo {
   width: 60vmin;

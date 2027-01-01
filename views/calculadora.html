@@ -1,5 +1,54 @@
-<div class="construction">
-  <i data-lucide="construction"></i>
-  <h2>En construcción</h2>
-  <p>La vista de Calculadora estará disponible pronto.</p>
+<link rel="stylesheet" href="css/calculadora.css">
+
+<div class="calc-view">
+
+  <header class="calc-header">
+    <h2>Calculadora de Recursos</h2>
+    <p>Elige una categoría para agregar</p>
+  </header>
+
+  <!-- Categorías -->
+  <div class="calc-categories">
+    <button class="calc-cat" data-cat="estructuras">
+      <i data-lucide="building-2"></i>
+      <span>Estructuras</span>
+    </button>
+    <button class="calc-cat" data-cat="herramientas">
+      <i data-lucide="wrench"></i>
+      <span>Herramientas</span>
+    </button>
+    <button class="calc-cat" data-cat="fabricacion">
+      <i data-lucide="hammer"></i>
+      <span>Fabricación</span>
+    </button>
+  </div>
+
+  <!-- Botón seleccionar -->
+  <button id="selectBtn" class="calc-select-btn" disabled>
+    <i data-lucide="plus"></i>
+    <span>Seleccionar</span>
+  </button>
+
+  <!-- Lista de items agregados -->
+  <div id="calcItems" class="calc-items"></div>
+
+</div>
+
+<!-- Total fijo abajo -->
+<div id="calcTotal" class="calc-total">
+  <h4>Total de recursos</h4>
+  <div id="calcTotalList" class="calc-total-list"></div>
+</div>
+
+<!-- Modal selector -->
+<div id="calcModal" class="calc-modal-overlay">
+  <div class="calc-modal">
+    <div class="calc-modal-header">
+      <h3 id="calcModalTitle">Seleccionar</h3>
+      <button id="calcModalClose" class="icon-btn" aria-label="Cerrar">
+        <i data-lucide="x"></i>
+      </button>
+    </div>
+    <div id="calcModalList" class="calc-modal-list"></div>
+  </div>
 </div>

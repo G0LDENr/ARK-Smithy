@@ -14,5 +14,21 @@ window.RECURSOS = {
   piedra: {
     nombre: "Piedra",
     imagen: "img/recursos/Piedra.png"
+  },
+  lingote_metal: {
+    nombre: "Lingote de Metal",
+    imagen: "img/recursos/Lingote-Metal.png"
+  },
+  carbon_vegetal: {
+    nombre: "Carbon Vegetal",
+    imagen: "img/recursos/Carbon-Vegetal.png"
+  },
+  fosforo: {
+    nombre: "Fosforo",
+    imagen: "img/recursos/Fosforo.png"
+  },
+  silex: {
+    nombre: "Silex",
+    imagen: "img/recursos/Silex.png"
   }
 };
